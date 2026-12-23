@@ -3,34 +3,36 @@ name: Funny Comb for Bald Heads
 heading: Funny Comb for Bald Heads
 seoTitle: Funny Comb for Bald Heads | Toothless Gag Gift in 6 Languages
 category: home-decor
-tagline: A 25 cm comb for bald heads, with no teeth at all and the joke written in one of six languages. A gag gift for bald dads, brothers and mates, made in Dublin.
+tagline: A 25 cm comb for bald heads, with no teeth at all and the joke written
+  in one of six languages. A gag gift for bald dads, brothers and mates, made in
+  Dublin.
 images:
-- /images/comb-for-bald-heads-01.jpg
-- /images/comb-for-bald-heads-02.jpg
-- /images/comb-for-bald-heads-03.jpg
-- /images/comb-for-bald-heads-04.jpg
-- /images/comb-for-bald-heads-05.jpg
-- /images/comb-for-bald-heads-06.jpg
-- /images/comb-for-bald-heads-07.jpg
+  - /images/comb-for-bald-heads-01.jpg
+  - /images/comb-for-bald-heads-02.jpg
+  - /images/comb-for-bald-heads-03.jpg
+  - /images/comb-for-bald-heads-04.jpg
+  - /images/comb-for-bald-heads-05.jpg
+  - /images/comb-for-bald-heads-06.jpg
+  - /images/comb-for-bald-heads-07.jpg
 icon: generic
-fromPrice: 13.45
+fromPrice: 15
 etsyUrl: https://make3die.etsy.com/listing/4595613040
-shipping: included
+shipping: standard
 priceMode: single
 optionsLabel: Options
 customFields:
-- id: language
-  label: Language
-  placeholder: English, Italian, Romanian, French, Spanish or Portuguese
-  required: true
-- id: colours
-  label: Colours (optional)
-  placeholder: Comb and lettering, e.g. black with white letters (the default)
-  required: false
+  - id: language
+    label: Language
+    placeholder: English, Italian, Romanian, French, Spanish or Portuguese
+    required: true
+  - id: colours
+    label: Colours (optional)
+    placeholder: Comb and lettering, e.g. black with white letters (the default)
+    required: false
 details:
-- made-in-dublin
-- made-to-order
-- collect-or-post
+  - made-in-dublin
+  - made-to-order
+  - collect-or-post
 ---
 A comb for bald heads. It follows the curve of the scalp and has no teeth at all, so it never snags. Hang it by the hook, hand it over with a straight face and wait.
 
