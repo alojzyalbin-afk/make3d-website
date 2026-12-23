@@ -40,11 +40,11 @@ The words on the handle come in six languages. Pick yours in the order form. The
 
 ### Details
 
-- Size: approx. 250 x 60 mm and 3 mm thick
-- Black PLA plastic with the lettering inlaid in a second colour, white unless you ask for another. The colour comes from the plastic itself, with no paint
-- Hanging hole at the top, for a hook or a nail
-- Six languages: English (COMB FOR BALD HEADS), Italian (PETTINE PER CALVI), Romanian (PIEPTAN PENTRU CHELIOSI), French (PEIGNE POUR CHAUVES), Spanish (PEINE PARA CALVOS) and Portuguese (PENTE PARA CARECAS)
-- 3D printed by me in Dublin, Ireland
+* Size: approx. 230 x 60 mm and 3 mm thick
+* Black PLA plastic with the lettering inlaid in a second colour, white unless you ask for another. The colour comes from the plastic itself, with no paint
+* Hanging hole at the top, for a hook or a nail
+* Six languages: English (COMB FOR BALD HEADS), Italian (PETTINE PER CALVI), Romanian (PIEPTAN PENTRU CHELIOSI), French (PEIGNE POUR CHAUVES), Spanish (PEINE PARA CALVOS) and Portuguese (PENTE PARA CARECAS)
+* 3D printed by me in Dublin, Ireland
 
 ### A gag gift, not a grooming tool
 
@@ -52,10 +52,10 @@ It is a joke. It has no teeth, so it does nothing to hair. The tips at both ends
 
 ### Great for
 
-- Bald dads, brothers, uncles and mates
-- Birthdays, Secret Santa and stocking fillers
-- Anyone who can laugh at their own head
-- A wall hook in the bathroom, the barber's or the man cave
+* Bald dads, brothers, uncles and mates
+* Birthdays, Secret Santa and stocking fillers
+* Anyone who can laugh at their own head
+* A wall hook in the bathroom, the barber's or the man cave
 
 ### Care
 
