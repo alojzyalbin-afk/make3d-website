@@ -12,4 +12,4 @@ Festive pieces printed in Dublin:
 - **HoHoHo sign:** a big light-up sign with Santa, an elf and a snowman.
 - **Gnome cottage:** a lantern that glows with an LED tea light.
 
-The baubles come with free delivery in Ireland, the EU and the US. Order early in December so everything arrives in time.
+Order early in December so everything arrives in time.

@@ -135,7 +135,7 @@ const shareImage = media.find((m) => !m.video)?.src ?? first?.poster;
           tiers={p.tiers}
           customFields={p.customFields}
           hasEtsy={!!p.etsyUrl}
-          freeIreland={p.shipping !== 'standard'}
+          freeIreland={p.shipping === 'free-ireland'}
         />
 
         {p.etsyUrl && (

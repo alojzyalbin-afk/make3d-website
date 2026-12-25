@@ -18,10 +18,10 @@ const products = defineCollection({
     // appears under the order form. Leave empty for items not listed there.
     etsyUrl: z.string().url().optional(),
 
-    // Delivery mode: 'free-ireland' (keyrings, magnets, sets), 'included' (postage built
-    // into the price), 'free-everywhere' (baubles) or 'standard' (postage added).
+    // Delivery mode: 'free-ireland' (keyrings and magnets) or 'standard'
+    // (everything else, postage added).
     // The rates live in src/lib/library.ts.
-    shipping: z.enum(['free-ireland', 'included', 'free-everywhere', 'standard']).default('standard'),
+    shipping: z.enum(['free-ireland', 'standard']).default('standard'),
 
     // Optional extra line under the delivery table on this product's page.
     deliveryNote: z.string().optional(),

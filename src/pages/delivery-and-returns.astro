@@ -4,10 +4,8 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { SHIPPING, DELIVERY } from '../lib/library';
 
 const tables = [
-  { title: 'Keyrings, fridge magnets and sets', rows: SHIPPING['free-ireland'].rows },
-  { title: 'Lamps, plaques, keepsakes and most other pieces', rows: SHIPPING.included.rows },
-  { title: 'Christmas baubles', rows: SHIPPING['free-everywhere'].rows },
-  { title: 'Large signs', rows: SHIPPING.standard.rows },
+  { title: 'Keyrings and fridge magnets', rows: SHIPPING['free-ireland'].rows },
+  { title: 'Everything else', rows: SHIPPING.standard.rows },
 ];
 ---
 
@@ -31,14 +29,12 @@ const tables = [
 
       <h2 class="font-display font-semibold text-xl text-paper pt-4">Postage</h2>
       <p>
-        Postage works in four ways, depending on the piece. The product page shows the one that applies,
-        and the tables below list all four.
+        Postage works in two ways, depending on the piece. The product page shows the one that applies,
+        and the tables below list both.
       </p>
       <ul>
-        <li><strong>Keyrings, fridge magnets and sets:</strong> the price is the same everywhere. Delivery in Ireland is free. For the EU, the first item adds the postage shown and each extra item in the same order adds the smaller amount.</li>
-        <li><strong>Lamps, plaques, keepsakes and most other pieces:</strong> delivery in Ireland is built into the price, so there is nothing to add. Buyers in the EU and the UK pay a little more on the price, and buyers in the US a little more again, instead of a separate postage charge.</li>
-        <li><strong>Christmas baubles:</strong> one price, with free delivery in Ireland, the EU and the US.</li>
-        <li><strong>Large signs:</strong> postage is added to the price. The first item costs the postage shown and each extra item in the same order adds the smaller amount.</li>
+        <li><strong>Keyrings and fridge magnets, single or in sets:</strong> delivery in Ireland is free. Anywhere else, ask me first and I'll tell you the postage.</li>
+        <li><strong>Everything else:</strong> postage is added to the price. The first item costs the postage shown and each extra item in the same order adds the smaller amount. The UK pays the EU rate.</li>
       </ul>
     </div>
 

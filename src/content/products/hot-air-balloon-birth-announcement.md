@@ -11,7 +11,7 @@ images:
 icon: dateBalloon
 fromPrice: 22.45
 etsyUrl: https://make3die.etsy.com/listing/4550646535
-shipping: included
+shipping: standard
 priceMode: single
 optionsLabel: Size
 options:

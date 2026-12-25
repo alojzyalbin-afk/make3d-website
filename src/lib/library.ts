@@ -31,17 +31,13 @@ export function formatEuro(value: number) {
 }
 
 /**
- * Delivery, same as the Etsy shipping profiles.
+ * Delivery rates on the site (set 25 Dec 2026).
  *
- * 'free-ireland'    = keyrings, fridge magnets and sets: same price everywhere, free in Ireland, postage added for the EU.
- * 'included'        = most other pieces: postage is built into the price in Ireland; EU and UK buyers pay a little more on
- *                     the price and US buyers a bit more again (the site shows Etsy's extra minus the 10% discount).
- * 'free-everywhere' = the Christmas baubles: one price, free delivery in Ireland, the EU and the US.
- * 'standard'        = the two large signs: postage added on top of the price.
+ * 'free-ireland' = keyrings and fridge magnets, single or in sets: free in Ireland, anywhere else on request.
+ * 'standard'     = everything else: postage added on top of the price. The UK pays the EU rate.
  *
- * extra = what each additional item in the same order adds (postage modes only).
- * worldwide = this mode also sells outside the EU, so the product page shows the rest-of-the-world delivery time
- *             and the import duty note.
+ * extra = what each additional item in the same order adds ('standard' only).
+ * worldwide = the product page shows the rest-of-the-world delivery time and the import duty note.
  */
 export const SHIPPING = {
   'free-ireland': {
@@ -49,28 +45,7 @@ export const SHIPPING = {
     worldwide: false,
     rows: [
       { region: 'Ireland', price: 'Free' },
-      { region: 'European Union', price: '€5', extra: '€5' },
-      { region: 'Outside the EU', price: 'Message me first' },
-    ],
-  },
-  included: {
-    badge: 'Free delivery in Ireland',
-    worldwide: true,
-    rows: [
-      { region: 'Ireland', price: 'Free, built into the price' },
-      { region: 'European Union and UK', price: '+€4.50 on the price' },
-      { region: 'United States', price: '+€6.30 on the price' },
-      { region: 'Anywhere else', price: 'Message me first' },
-    ],
-  },
-  'free-everywhere': {
-    badge: 'Free delivery in Ireland, the EU and the US',
-    worldwide: true,
-    rows: [
-      { region: 'Ireland', price: 'Free' },
-      { region: 'European Union', price: 'Free' },
-      { region: 'United States', price: 'Free' },
-      { region: 'Anywhere else', price: 'Message me first' },
+      { region: 'Outside Ireland', price: 'Ask me first' },
     ],
   },
   standard: {
@@ -78,7 +53,7 @@ export const SHIPPING = {
     worldwide: true,
     rows: [
       { region: 'Ireland', price: '€5', extra: '€5' },
-      { region: 'European Union', price: '€10', extra: '€5' },
+      { region: 'European Union and UK', price: '€10', extra: '€5' },
       { region: 'Rest of the world', price: '€15', extra: '€10' },
     ],
   },

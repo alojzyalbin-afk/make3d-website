@@ -53,13 +53,11 @@ collections:
       - label: "Delivery"
         name: "shipping"
         widget: "select"
-        default: "included"
+        default: "standard"
         options:
-          - { label: "Keyrings, magnets and sets: same price everywhere, free in Ireland, EU postage €5 + €5", value: "free-ireland" }
-          - { label: "Delivery built into the price: free in Ireland, EU and UK +€4.50 on the price, US +€6.30", value: "included" }
-          - { label: "Free delivery in Ireland, the EU and the US (Christmas baubles)", value: "free-everywhere" }
-          - { label: "Postage added: Ireland €5 + €5, EU €10 + €5, rest of world €15 + €10 (large signs)", value: "standard" }
-        hint: "Sets the delivery table on the product page. Matches the shipping profile used on Etsy."
+          - { label: "Keyrings and magnets: free in Ireland, outside Ireland on request", value: "free-ireland" }
+          - { label: "Everything else: Ireland €5 + €5, EU and UK €10 + €5, rest of world €15 + €10", value: "standard" }
+        hint: "Sets the delivery table on the product page."
       - { label: "Delivery note (optional)", name: "deliveryNote", widget: "string", required: false, hint: "One extra line under the delivery table, for example an extra charge for the EU." }
       - label: "Pricing type"
         name: "priceMode"

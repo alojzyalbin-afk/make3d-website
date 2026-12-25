@@ -25,7 +25,7 @@ images:
 icon: generic
 fromPrice: 35.95
 etsyUrl: https://make3die.etsy.com/listing/4598952307
-shipping: included
+shipping: standard
 priceMode: single
 optionsLabel: Compartments
 options:

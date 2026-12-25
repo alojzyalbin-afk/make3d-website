@@ -20,7 +20,7 @@ images:
 - /images/personalised-christmas-gift-tags-set-of-3-12.jpg
 fromPrice: 16.15
 etsyUrl: https://make3die.etsy.com/listing/4605965913
-shipping: free-everywhere
+shipping: standard
 priceMode: single
 optionsLabel: Options
 customFields:

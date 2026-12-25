@@ -10,7 +10,7 @@ images:
 icon: generic
 fromPrice: 14.35
 etsyUrl: https://make3die.etsy.com/listing/4600469007
-shipping: free-ireland
+shipping: standard
 priceMode: single
 optionsLabel: Colour
 options:

@@ -17,7 +17,7 @@ images:
 icon: generic
 fromPrice: 53.95
 etsyUrl: https://make3die.etsy.com/listing/4598270145
-shipping: included
+shipping: standard
 priceMode: single
 optionsLabel: Options
 customFields:

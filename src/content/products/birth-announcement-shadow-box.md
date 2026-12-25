@@ -12,7 +12,7 @@ images:
 icon: shadowBox
 fromPrice: 40.45
 etsyUrl: https://make3die.etsy.com/listing/4550031242
-shipping: included
+shipping: standard
 priceMode: single
 optionsLabel: Decoration
 options:

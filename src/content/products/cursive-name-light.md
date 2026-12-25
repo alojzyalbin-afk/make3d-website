@@ -22,7 +22,7 @@ images:
 icon: nameLights
 fromPrice: 40.45
 etsyUrl: https://make3die.etsy.com/listing/4550182391
-shipping: included
+shipping: standard
 priceMode: single
 optionsLabel: Height
 options:

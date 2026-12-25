@@ -24,7 +24,7 @@ images:
 icon: generic
 fromPrice: 20.25
 etsyUrl: https://make3die.etsy.com/listing/4591487622
-shipping: included
+shipping: standard
 priceMode: single
 optionsLabel: Number of hooks
 options:
