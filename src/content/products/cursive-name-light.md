@@ -20,22 +20,22 @@ images:
 - /images/cursive-name-light-13.jpg
 - /images/cursive-name-light-14.mp4
 icon: nameLights
-fromPrice: 40.45
+fromPrice: 35.45
 etsyUrl: https://make3die.etsy.com/listing/4550182391
 shipping: standard
 priceMode: single
 optionsLabel: Height
 options:
 - label: 15 cm
-  price: 40.45
+  price: 35.45
 - label: 17 cm
-  price: 44.95
+  price: 39.95
 - label: 20 cm
-  price: 49.45
+  price: 44.45
 - label: 22 cm
-  price: 53.95
+  price: 48.95
 - label: 25 cm
-  price: 58.45
+  price: 53.45
 customFields:
 - id: letter
   label: Main letter

@@ -9,22 +9,22 @@ images:
 - /images/hot-air-balloon-birth-announcement-02.jpg
 - /images/hot-air-balloon-birth-announcement-03.jpg
 icon: dateBalloon
-fromPrice: 22.45
+fromPrice: 17.45
 etsyUrl: https://make3die.etsy.com/listing/4550646535
 shipping: standard
 priceMode: single
 optionsLabel: Size
 options:
 - label: 15 cm
-  price: 22.45
+  price: 17.45
 - label: 17 cm
-  price: 26.95
+  price: 21.95
 - label: 20 cm
-  price: 31.45
+  price: 26.45
 - label: 22 cm
-  price: 35.95
+  price: 30.95
 - label: 25 cm
-  price: 40.45
+  price: 35.45
 customFields:
 - id: colour
   label: Colour

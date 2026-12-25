@@ -11,7 +11,7 @@ images:
 - /images/georgian-door-desk-ornament-04.jpg
 - /images/georgian-door-desk-ornament-05.jpg
 icon: generic
-fromPrice: 17.95
+fromPrice: 12.95
 etsyUrl: https://make3die.etsy.com/listing/4593785051
 shipping: standard
 priceMode: single

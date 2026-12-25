@@ -10,20 +10,20 @@ images:
 - /images/birth-announcement-shadow-box-03.jpg
 - /images/birth-announcement-shadow-box-04.jpg
 icon: shadowBox
-fromPrice: 40.45
+fromPrice: 35.45
 etsyUrl: https://make3die.etsy.com/listing/4550031242
 shipping: standard
 priceMode: single
 optionsLabel: Decoration
 options:
 - label: Balloon
-  price: 40.45
+  price: 35.45
 - label: Bow
-  price: 40.45
+  price: 35.45
 - label: Photo frame
-  price: 44.95
+  price: 39.95
 - label: Teddy bear
-  price: 49.45
+  price: 44.45
 customFields:
 - id: colour
   label: Colour

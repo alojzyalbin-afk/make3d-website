@@ -14,7 +14,7 @@ images:
 - /images/dachshund-ruler-07.jpg
 - /images/dachshund-ruler-08.jpg
 icon: generic
-fromPrice: 16.15
+fromPrice: 11.15
 etsyUrl: https://make3die.etsy.com/listing/4595562278
 shipping: standard
 priceMode: single

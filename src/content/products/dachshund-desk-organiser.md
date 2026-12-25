@@ -23,28 +23,28 @@ images:
 - /images/dachshund-desk-organiser-16.jpg
 - /images/dachshund-desk-organiser-17.jpg
 icon: generic
-fromPrice: 35.95
+fromPrice: 30.95
 etsyUrl: https://make3die.etsy.com/listing/4598952307
 shipping: standard
 priceMode: single
 optionsLabel: Compartments
 options:
 - label: 1 compartment
-  price: 35.95
+  price: 30.95
 - label: 1 compartment + phone slot
-  price: 45.9
+  price: 40.9
 - label: 2 compartments
-  price: 42.75
+  price: 37.75
 - label: 2 compartments + phone slot
-  price: 52.65
+  price: 47.65
 - label: 3 compartments
-  price: 49.5
+  price: 44.5
 - label: 3 compartments + phone slot
-  price: 59.4
+  price: 54.4
 - label: 4 compartments
-  price: 56.25
+  price: 51.25
 - label: 4 compartments + phone slot
-  price: 66.15
+  price: 61.15
 customFields:
 - id: dogName
   label: Dog's name for the collar tag (best at 8 letters or fewer)

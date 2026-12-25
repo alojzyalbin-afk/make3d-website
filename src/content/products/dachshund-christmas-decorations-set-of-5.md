@@ -8,20 +8,20 @@ images:
 - /images/dachshund-christmas-decorations-set-of-5-01.jpg
 - /images/dachshund-christmas-decorations-set-of-5-02.jpg
 icon: generic
-fromPrice: 14.35
+fromPrice: 9.35
 etsyUrl: https://make3die.etsy.com/listing/4600469007
 shipping: standard
 priceMode: single
 optionsLabel: Colour
 options:
 - label: White
-  price: 14.35
+  price: 9.35
 - label: Titanium Steel
-  price: 14.35
+  price: 9.35
 - label: Candy Red
-  price: 14.35
+  price: 9.35
 - label: Gold
-  price: 14.35
+  price: 9.35
 customFields:
 - id: name
   label: Name (optional, up to 15 characters)
