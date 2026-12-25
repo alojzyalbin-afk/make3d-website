@@ -13,32 +13,32 @@ images:
 - /images/dachshund-fridge-magnets-set-of-5-06.jpg
 - /images/dachshund-fridge-magnets-set-of-5-07.jpg
 icon: generic
-fromPrice: 11.65
+fromPrice: 10.75
 etsyUrl: https://make3die.etsy.com/listing/4600417621
 shipping: free-ireland
 priceMode: single
 optionsLabel: Colour
 options:
 - label: Apple Green
-  price: 11.65
+  price: 10.75
 - label: Mint Green
-  price: 11.65
+  price: 10.75
 - label: Olive Green
-  price: 11.65
+  price: 10.75
 - label: Red
-  price: 11.65
+  price: 10.75
 - label: Orange
-  price: 11.65
+  price: 10.75
 - label: Blue
-  price: 11.65
+  price: 10.75
 - label: Ice Blue
-  price: 11.65
+  price: 10.75
 - label: Cherry Red
-  price: 11.65
+  price: 10.75
 - label: Pink
-  price: 11.65
+  price: 10.75
 - label: Mustard Green
-  price: 11.65
+  price: 10.75
 customFields:
 - id: name
   label: Name (optional, up to 15 characters)

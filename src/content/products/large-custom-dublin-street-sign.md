@@ -10,7 +10,7 @@ images:
 - /images/large-custom-dublin-street-sign-03.jpg
 - /images/large-custom-dublin-street-sign-04.jpg
 icon: generic
-fromPrice: 14.35
+fromPrice: 15.25
 etsyUrl: https://make3die.etsy.com/listing/4581201555
 shipping: standard
 deliveryNote: The prices on this page are for Ireland. For the EU and the UK add €4.50 to the price of the sign, and for the United States add €6.30, as well as the postage in the table.
@@ -18,11 +18,11 @@ priceMode: single
 optionsLabel: Width
 options:
 - label: 150 mm
-  price: 14.35
+  price: 15.25
 - label: 250 mm
-  price: 19.75
+  price: 20.65
 - label: 285 mm
-  price: 22.45
+  price: 23.35
 customFields:
 - id: irishName
   label: Irish name (optional)

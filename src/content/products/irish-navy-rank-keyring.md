@@ -27,30 +27,30 @@ images:
 - /images/irish-navy-rank-keyring-20.mp4
 - /images/irish-navy-rank-keyring-21.mp4
 icon: generic
-fromPrice: 11.65
+fromPrice: 12.55
 etsyUrl: https://make3die.etsy.com/listing/4588068700
 shipping: free-ireland
 priceMode: single
 optionsLabel: Rank
 options:
 - label: Recruit (no insignia)
-  price: 11.65
+  price: 12.55
 - label: Ordinary Seaman
-  price: 11.65
+  price: 12.55
 - label: Able Seaman
-  price: 11.65
+  price: 12.55
 - label: Leading Seaman
-  price: 11.65
+  price: 12.55
 - label: Petty Officer
-  price: 11.65
+  price: 12.55
 - label: Senior Petty Officer
-  price: 11.65
+  price: 12.55
 - label: Chief Petty Officer
-  price: 11.65
+  price: 12.55
 - label: Senior Chief Petty Officer
-  price: 11.65
+  price: 12.55
 - label: Warrant Officer
-  price: 11.65
+  price: 12.55
 customFields:
 - id: surname
   label: Surname (up to 14 characters)

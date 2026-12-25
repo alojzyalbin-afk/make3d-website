@@ -18,30 +18,30 @@ images:
 - /images/irish-army-rank-keyring-11.jpg
 - /images/irish-army-rank-keyring-12.jpg
 icon: generic
-fromPrice: 11.65
+fromPrice: 12.55
 etsyUrl: https://make3die.etsy.com/listing/4585358533
 shipping: free-ireland
 priceMode: single
 optionsLabel: Rank
 options:
 - label: Recruit (no insignia)
-  price: 11.65
+  price: 12.55
 - label: 2 Star Private
-  price: 11.65
+  price: 12.55
 - label: 3 Star Private, Gunner and Trooper
-  price: 11.65
+  price: 12.55
 - label: Corporal
-  price: 11.65
+  price: 12.55
 - label: Sergeant
-  price: 11.65
+  price: 12.55
 - label: Company Quartermaster Sergeant
-  price: 11.65
+  price: 12.55
 - label: Company Sergeant
-  price: 11.65
+  price: 12.55
 - label: Battalion Quartermaster Sergeant
-  price: 11.65
+  price: 12.55
 - label: Battalion Sergeant Major
-  price: 11.65
+  price: 12.55
 customFields:
 - id: surname
   label: Surname (up to 14 characters)

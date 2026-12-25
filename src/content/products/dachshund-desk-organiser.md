@@ -23,14 +23,14 @@ images:
 - /images/dachshund-desk-organiser-16.jpg
 - /images/dachshund-desk-organiser-17.jpg
 icon: generic
-fromPrice: 36
+fromPrice: 35.95
 etsyUrl: https://make3die.etsy.com/listing/4598952307
 shipping: included
 priceMode: single
 optionsLabel: Compartments
 options:
 - label: 1 compartment
-  price: 36
+  price: 35.95
 - label: 1 compartment + phone slot
   price: 45.9
 - label: 2 compartments

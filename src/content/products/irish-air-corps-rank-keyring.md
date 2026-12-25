@@ -23,30 +23,30 @@ images:
 - /images/irish-air-corps-rank-keyring-16.mp4
 - /images/irish-air-corps-rank-keyring-17.mp4
 icon: generic
-fromPrice: 11.65
+fromPrice: 12.55
 etsyUrl: https://make3die.etsy.com/listing/4590642898
 shipping: free-ireland
 priceMode: single
 optionsLabel: Rank
 options:
 - label: Apprentice
-  price: 11.65
+  price: 12.55
 - label: 2 Star Airman
-  price: 11.65
+  price: 12.55
 - label: 3 Star Airman
-  price: 11.65
+  price: 12.55
 - label: Corporal
-  price: 11.65
+  price: 12.55
 - label: Sergeant
-  price: 11.65
+  price: 12.55
 - label: Flight Quartermaster Sergeant
-  price: 11.65
+  price: 12.55
 - label: Flight Sergeant
-  price: 11.65
+  price: 12.55
 - label: Regimental Quartermaster Sergeant
-  price: 11.65
+  price: 12.55
 - label: Regimental Sergeant Major
-  price: 11.65
+  price: 12.55
 customFields:
 - id: surname
   label: Surname (up to 14 characters)

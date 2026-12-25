@@ -19,7 +19,7 @@ images:
 - /images/irish-mammy-wooden-spoon-plaque-12.mp4
 - /images/irish-mammy-wooden-spoon-plaque-13.mp4
 icon: generic
-fromPrice: 22.45
+fromPrice: 26.95
 etsyUrl: https://make3die.etsy.com/listing/4592806661
 shipping: included
 priceMode: single

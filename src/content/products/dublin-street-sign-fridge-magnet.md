@@ -10,7 +10,7 @@ images:
 - /images/dublin-street-sign-fridge-magnet-03.jpg
 - /images/dublin-street-sign-fridge-magnet-04.jpg
 icon: generic
-fromPrice: 11.65
+fromPrice: 12.55
 etsyUrl: https://make3die.etsy.com/listing/4579550538
 shipping: free-ireland
 priceMode: single

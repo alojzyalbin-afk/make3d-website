@@ -11,16 +11,16 @@ images:
 - /images/star-of-life-keyring-04.jpg
 - /images/star-of-life-keyring-05.jpg
 icon: generic
-fromPrice: 11.65
+fromPrice: 10.75
 etsyUrl: https://make3die.etsy.com/listing/4574819267
 shipping: free-ireland
 priceMode: single
 optionsLabel: Colour
 options:
 - label: Navy blue
-  price: 11.65
+  price: 10.75
 - label: Grey
-  price: 11.65
+  price: 10.75
 customFields:
 - id: keyringText
   label: Text to show (up to 10 characters)
