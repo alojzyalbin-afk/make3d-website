@@ -21,14 +21,14 @@ images:
 - /images/large-custom-irish-road-sign-14.mp4
 - /images/large-custom-irish-road-sign-15.mp4
 icon: generic
-fromPrice: 16.15
+fromPrice: 14.35
 etsyUrl: https://make3die.etsy.com/listing/4580709016
 shipping: standard
 priceMode: single
 optionsLabel: Width
 options:
 - label: 150 mm
-  price: 16.15
+  price: 14.35
 - label: 250 mm
   price: 22.45
 - label: 290 mm
