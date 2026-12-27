@@ -47,7 +47,7 @@ customFields:
   required: true
 - id: colourStyle
   label: Colour style
-  placeholder: Classic (black and white), Heritage (brown and white) or Scenic (green and white)
+  placeholder: Classic, Heritage or Scenic
   required: true
 details:
 - freestanding-no-power

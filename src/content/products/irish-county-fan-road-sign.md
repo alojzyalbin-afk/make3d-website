@@ -38,11 +38,11 @@ options:
 customFields:
 - id: county
   label: County
-  placeholder: e.g. Dublin (all 32 counties plus London and New York)
+  placeholder: e.g. Dublin
   required: true
 - id: distance
   label: Distance in km
-  placeholder: e.g. 5 (I print 5 if you leave it blank)
+  placeholder: 5 if left blank
   required: false
 - id: arrow
   label: Arrow direction
