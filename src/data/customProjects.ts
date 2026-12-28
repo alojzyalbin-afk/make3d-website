@@ -56,12 +56,12 @@ export const customProjects: CustomProject[] = [
     title: 'Miniature blazer keyring for a Lady Captain',
     short: 'A tiny green club blazer with raised lapels, a pocket crest and a banner',
     paragraphs: [
-      'A miniature club blazer made as a keyring, a gift for a golf club Lady Captain. It has a white shirt, raised lapels, a button, a pocket with a small gold stag and a gold banner across the front, with more details on the back.',
+      'A miniature club blazer made as a keyring, a gift for a golf club Lady Captain. It has a white shirt, raised lapels, a button, a pocket with a small gold stag and a gold banner across the front. The back has the club name, a gold stag and a centenary banner.',
       'Club captains, team managers, coaches and committee members are hard to buy for, so a small version of their own blazer or jersey makes a very personal present. Send me a photo and I will design it in the right colours.',
     ],
     keywords: 'Lady Captain gift, golf club gift, blazer keyring, club captain present, personalised golf keyring, custom 3D printed keyring, Dublin',
     alt: 'Custom 3D printed miniature green blazer keyring with a gold Lady Captain banner',
-    images: set('custom-blazer-keyring', 1),
+    images: set('custom-blazer-keyring', 2),
   },
   {
     slug: 'drawing-to-badges',
