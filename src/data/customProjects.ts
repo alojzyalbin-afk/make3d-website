@@ -16,6 +16,78 @@ const set = (slug: string, n: number, video?: number) =>
 
 export const customProjects: CustomProject[] = [
   {
+    slug: 'dog-groomer-sign',
+    title: 'Freestanding business sign for a dog groomer',
+    short: 'A logo turned into a raised, multi-colour sign on its own base',
+    paragraphs: [
+      'A dog groomer sent me the business logo and I turned it into a raised 3D printed sign, about 25 cm wide. The dog in the bath, the bubbles, the paw prints and the lettering all stand out from the white plate. It slots into a separate base, so it stands on its own in a display cabinet, on a counter or on a shelf.',
+      'I can make the same kind of sign for salons, shops, cafes, clinics, market stalls and home businesses. Send me your logo and tell me the size, the colours and where it will go. The colours come from the plastic itself, with no paint or stickers to peel off.',
+    ],
+    keywords: 'custom logo sign, 3D printed business sign, freestanding shop sign, dog groomer sign, salon counter sign, raised logo, small business signage, Dublin',
+    alt: 'Custom 3D printed freestanding dog groomer sign with a dog in a pink bath and raised lettering',
+    images: set('custom-dog-groomer-sign', 4),
+  },
+  {
+    slug: 'sports-club-signs',
+    title: 'Street signs for sports clubs',
+    short: 'Dublin street sign style plaques with club names, in different colours',
+    paragraphs: [
+      'A set of signs in the style of a Dublin street sign, made for one customer with tennis and pitch and putt club names instead of streets. Each sign has its own background colour, a white frame, raised lettering and a number in the panel on the right.',
+      'You can put almost anything on a sign like this: a club, a pub, a favourite place, a team, a song or a family joke. Order one or a matching set, choose the colours for each and I send you a preview before I print.',
+    ],
+    keywords: 'custom street sign, sports club sign, tennis club gift, pitch and putt sign, Dublin street sign, personalised plaque, set of signs, Dublin',
+    alt: 'Custom 3D printed signs in the style of Dublin street signs with tennis and pitch and putt club names',
+    images: set('custom-club-signs', 1),
+  },
+  {
+    slug: 'hoodie-speaker-holders',
+    title: 'Hoodie holders for a smart speaker',
+    short: 'Two little characters in hoodies and runners that hold a round speaker',
+    paragraphs: [
+      'Two holders for small round smart speakers, 3D printed as little characters in a hoodie, black trousers and matching runners. The speaker sits in the hood, like a head, and a gap at the back leaves room for the cable.',
+      'They were printed in two colours for the same customer. Tell me what you want to hold, for example a speaker, a phone, a controller or headphones, and which colours suit your room.',
+    ],
+    keywords: 'smart speaker holder, speaker stand, hoodie speaker holder, 3D printed desk accessory, kids room decor, custom colours, Dublin',
+    alt: 'Two 3D printed smart speaker holders shaped like characters in orange and pale yellow hoodies',
+    images: set('custom-hoodie-speaker-holders', 2),
+  },
+  {
+    slug: 'blazer-keyring',
+    title: 'Miniature blazer keyring for a Lady Captain',
+    short: 'A tiny green club blazer with raised lapels, a pocket crest and a banner',
+    paragraphs: [
+      'A miniature club blazer made as a keyring, a gift for a golf club Lady Captain. It has a white shirt, raised lapels, a button, a pocket with a small gold stag and a gold banner across the front, with more details on the back.',
+      'Club captains, team managers, coaches and committee members are hard to buy for, so a small version of their own blazer or jersey makes a very personal present. Send me a photo and I will design it in the right colours.',
+    ],
+    keywords: 'Lady Captain gift, golf club gift, blazer keyring, club captain present, personalised golf keyring, custom 3D printed keyring, Dublin',
+    alt: 'Custom 3D printed miniature green blazer keyring with a gold Lady Captain banner',
+    images: set('custom-blazer-keyring', 1),
+  },
+  {
+    slug: 'drawing-to-badges',
+    title: 'Drawings turned into badges, magnets and keyrings',
+    short: 'Two hand-drawn characters printed as pins, fridge magnets and keyrings',
+    paragraphs: [
+      'Two funny purple characters with orange feet, printed in colour from the drawings a customer sent me. The same characters were made in three versions: badges with a pin on the back, magnets for the fridge and keyrings with a chain.',
+      'A drawing by your child, a doodle, a mascot or a cartoon of your own can become something you use every day. Take a clear photo of the drawing, tell me the size and choose a pin, a magnet or a keyring. It is a lovely present for parents and grandparents.',
+    ],
+    keywords: 'child drawing keyring, drawing to badge, custom pin badge, kids drawing gift, custom fridge magnet, gift for dad, gift for grandparents, Dublin',
+    alt: 'Custom 3D printed badges, magnets and keyrings of two purple hand-drawn characters with orange feet',
+    images: set('custom-character-badges', 4),
+  },
+  {
+    slug: 'company-christmas-ornament',
+    title: 'Christmas ornament with a company logo',
+    short: 'A builder under a parachute, made for Parr Crane Services',
+    paragraphs: [
+      'A personalised Christmas ornament made for Parr Crane Services: a smiling builder in a hard hat and hi-vis, hanging from a parachute with the company logo. The name is on the helmet and it comes with a ribbon, ready for the tree.',
+      'It is a flat piece built from coloured layers, so the logo and the small details stay sharp. Ornaments like this work well as staff presents, thank you gifts for clients and leaving presents, from a single piece to a batch with a different name on each one.',
+    ],
+    keywords: 'company Christmas ornament, corporate gift, logo ornament, personalised staff gift, construction gift, custom Christmas decoration, Dublin',
+    alt: 'Custom 3D printed Christmas ornament of a builder under a parachute with the Parr Crane Services logo',
+    images: set('custom-parachute-ornament', 5),
+  },
+  {
     slug: 'explorer-compass-locket',
     title: 'Cartoon-style explorer compass locket',
     short: 'Gold and turquoise star compass that opens to a hidden constellation',
