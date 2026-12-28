@@ -135,6 +135,8 @@ This is for one sign only. It does not include wall fixings or the props in the 
 
 The colours are the closest match I have in plastic to the team colours. A few counties have a different lettering colour so the words are easy to read.
 
+I make the same sign in a small size, as [a keyring](/shop/irish-county-fan-keyring/) and as [a fridge magnet](/shop/irish-county-fan-fridge-magnet/).
+
 ### Care
 
 For indoor use. PLA plastic softens in heat, so keep it away from radiators, fires and hot sunny windows. Wipe with a soft damp cloth.
