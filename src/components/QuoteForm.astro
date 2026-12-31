@@ -35,6 +35,11 @@ const { slug, name, fromPrice, priceMode, optionsLabel = 'Options', options = []
 
 const priceMatrix = priceMode === 'matrix' ? Object.fromEntries(tiers.map((t) => [t.key, t.prices])) : null;
 const initialPrice = priceMode === 'matrix' ? tiers[0]?.prices[0] ?? fromPrice : options[0]?.price ?? fromPrice;
+// A product field with the same id as one of the form's own fields (e.g. the
+// name printed on a keyring and the customer's name) would clash in the order
+// email, so it is sent as product_name, product_email and so on.
+const RESERVED = new Set(['access_key', 'subject', 'botcheck', 'tier', 'size', 'option', 'delivery', 'name', 'email', 'notes']);
+const fieldKey = (id: string) => (RESERVED.has(id) ? `product_${id}` : id);
 const euro = (v: number) => (Number.isInteger(v) ? `€${v}` : `€${v.toFixed(2)}`);
 ---
 
@@ -104,8 +109,8 @@ const euro = (v: number) => (Number.isInteger(v) ? `€${v}` : `€${v.toFixed(2
       <div class="grid grid-cols-2 gap-4">
         {customFields.map((field) => (
           <div>
-            <label for={field.id} class="block text-sm font-medium mb-1.5">{field.label}</label>
-            <input id={field.id} name={field.id} type="text" placeholder={field.placeholder} required={field.required}
+            <label for={fieldKey(field.id)} class="block text-sm font-medium mb-1.5">{field.label}</label>
+            <input id={fieldKey(field.id)} name={fieldKey(field.id)} type="text" placeholder={field.placeholder} required={field.required}
               class="w-full rounded-lg border border-paper/15 bg-paper/[0.04] px-3 py-2.5 text-sm text-paper placeholder:text-muted focus:outline-none focus:ring-2 focus:ring-gold" />
           </div>
         ))}
