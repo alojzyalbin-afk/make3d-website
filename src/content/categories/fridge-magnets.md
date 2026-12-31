@@ -9,4 +9,6 @@ Magnets in the style of the signs you see on every Irish road and Dublin street,
 
 For county supporters there is a mini scarf with your name and a road sign for the fan, both in your county colours.
 
+There is also a small Dublin shield with three castles and an N plate for a new driver in the house.
+
 They make small housewarming presents and souvenirs for anyone missing home. Every magnet is posted free in Ireland.
