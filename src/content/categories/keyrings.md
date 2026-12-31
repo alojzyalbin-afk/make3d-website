@@ -19,4 +19,4 @@ Small, personal and made to order in Dublin. Pick a keyring, tell me the name, p
 - **New drivers:** a small N plate with a name and the date they passed on the back.
 - **Dublin:** a navy shield with three sky blue castles.
 
-Every keyring is posted free in Ireland.
+Every keyring is posted free in Ireland, except the hurley, which goes with tracking for €5.
